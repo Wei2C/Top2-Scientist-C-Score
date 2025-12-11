@@ -1,0 +1,5 @@
+{
+  "name": "C-Score Calculator (Top 2% Scientist)",
+  "description": "A specialized calculator for the 'Composite Score' (c-score) used in the Stanford/Elsevier Top 2% Scientist rankings, featuring AI-powered bibliometric analysis.",
+  "requestFramePermissions": []
+}
